@@ -1,4 +1,4 @@
-Recommended IDEs for ROS
+# Recommended IDEs for ROS
 
 General overview:
 http://wiki.ros.org/IDEs
@@ -6,5 +6,23 @@ http://wiki.ros.org/IDEs
 Pycharm (Python Editor, free version):
 http://wiki.ros.org/IDEs#PyCharm_.28community_edition.29
 
+# Udacity base
+
 Udacity Simulator:
 https://github.com/udacity/CarND-Capstone/releases
+
+Udacity's VM image (but recommending a native installation of ROS --> performance improvements)
+https://s3-us-west-1.amazonaws.com/udacity-selfdrivingcar/Udacity_VM_Base_V1.0.0.zip
+
+# ROS Setup
+
+The installation of ROS is quite straight forward using a well-known Linux distribution like Ubuntu (which can be installed in addition to Windows):
+
+Download of Ubuntu 16.04 (most current version compatible with ROS): 
+http://releases.ubuntu.com/16.04/
+
+Installation instructions:
+https://help.ubuntu.com/community/Installation
+
+Instructions to install ROS Kinetic:  
+http://wiki.ros.org/kinetic/Installation
