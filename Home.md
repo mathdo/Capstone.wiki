@@ -1,3 +1,7 @@
 Welcome to the Capstone wiki!
 
-Index
+[General]
+
+[To do](https://github.com/mathdo/Capstone/wiki/To-do)
+
+[Tools](https://github.com/mathdo/Capstone/wiki/Tools)
