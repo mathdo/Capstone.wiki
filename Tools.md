@@ -26,3 +26,8 @@ https://help.ubuntu.com/community/Installation
 
 Instructions to install ROS Kinetic:  
 http://wiki.ros.org/kinetic/Installation
+
+# Github
+
+A Beginner’s Git and GitHub Tutorial:  
+https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html
