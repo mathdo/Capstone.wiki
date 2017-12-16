@@ -4,6 +4,8 @@
 https://discussions.udacity.com/t/tip-rate-limiting-to-fix-high-vm-cpu-control-latency-off-road-driving/443576  
 https://discussions.udacity.com/t/car-freezes-in-simulator-solved/363942  
 https://discussions.udacity.com/t/using-pycharm-with-ros/405990  
+Please also be aware of the following (from Udactiy's project description):  
+The project that is evaluated on the vehicle should not have any external libraries that aren't included in the starter repo
 
 ## Control
 https://discussions.udacity.com/t/car-not-moving-forward-solved/401020  
@@ -20,5 +22,4 @@ https://drive.google.com/file/d/0B-Eiyn-CUQtxdUZWMkFfQzdObUE/view (data set used
 
 ## Prediction
 
-Please also be aware of the following (from Udactiy's project description):
-The project that is evaluated on the vehicle should not have any external libraries that aren't included in the starter repo
+
