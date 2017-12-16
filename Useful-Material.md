@@ -1,0 +1,24 @@
+# Collection of (potentially) useful material
+
+## General
+https://discussions.udacity.com/t/tip-rate-limiting-to-fix-high-vm-cpu-control-latency-off-road-driving/443576  
+https://discussions.udacity.com/t/car-freezes-in-simulator-solved/363942  
+https://discussions.udacity.com/t/using-pycharm-with-ros/405990  
+
+## Control
+https://discussions.udacity.com/t/car-not-moving-forward-solved/401020  
+https://discussions.udacity.com/t/cant-find-the-rosbag-which-dbw-test-used-for-testing/390138  
+https://discussions.udacity.com/t/solved-compute-cte-without-car-position/364383  
+
+## Perception
+https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58  
+https://hci.iwr.uni-heidelberg.de/node/6132 Bosch Dataset  
+https://github.com/jorcus/CarND-Capstone-Dataset  
+https://discussions.udacity.com/t/survey-traffic-lights/342249
+https://becominghuman.ai/traffic-light-detection-tensorflow-api-c75fdbadac62  
+https://drive.google.com/file/d/0B-Eiyn-CUQtxdUZWMkFfQzdObUE/view (data set used in the article above)
+
+## Prediction
+
+Please also be aware of the following (from Udactiy's project description):
+The project that is evaluated on the vehicle should not have any external libraries that aren't included in the starter repo
