@@ -31,3 +31,10 @@ http://wiki.ros.org/kinetic/Installation
 
 A Beginner’s Git and GitHub Tutorial:  
 https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html
+
+# Code style
+
+Do not use tabs!  
+The Udacity repository uses 4 space indentation. Please be sure to set the preferences on your editor replace tabs with spaces.  
+
+
