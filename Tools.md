@@ -31,6 +31,10 @@ http://wiki.ros.org/kinetic/Installation
 
 A Beginner’s Git and GitHub Tutorial:  
 https://blog.udacity.com/2015/06/a-beginners-git-github-tutorial.html
+15 Minutes Online training to get used to the most commonly used terminal commands:  
+https://try.github.io/  
+Another short guide:  
+http://rogerdudler.github.io/git-guide/  
 
 # Code style
 
