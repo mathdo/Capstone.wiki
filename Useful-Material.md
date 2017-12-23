@@ -22,4 +22,9 @@ https://drive.google.com/file/d/0B-Eiyn-CUQtxdUZWMkFfQzdObUE/view (dataset used 
 
 ## Prediction
 
-
+## Simulator (performance)
+https://discussions.udacity.com/t/simulator-issues/384140  
+https://discussions.udacity.com/t/simulator-is-lagging-more-than-before/359105  
+https://discussions.udacity.com/t/docker-container-to-compile-and-run-project-linux-and-mac/362893  
+https://discussions.udacity.com/t/trick-for-using-gpu-for-capstone-on-windows/445461  
+https://discussions.udacity.com/t/car-freezes-in-simulator-solved/363942 ("monkey patch" included & activated in repo)  
