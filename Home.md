@@ -6,4 +6,4 @@ Welcome to our small capstone project wiki!
 
 [Useful Material](https://github.com/mathdo/Capstone/wiki/Useful-Material)
 
-[Submission Checklist](https://github.com/mathdo/Capstone/wiki/Project-submission)
+[Project submission checklist](https://github.com/mathdo/Capstone/wiki/Project-submission)
