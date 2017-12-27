@@ -1,4 +1,10 @@
-# From Udacity's project description 
+# Guidelines for project submission (from Udacity's project description)
+
+## Project submission
+
+This project is unlike other projects you have experienced so far in the Nanodegree: although there is no formal code review for this project, your team’s code will be run on Carla (once it has passed simulator testing at Udacity), and you will receive complete ROS bag data and log files in return! You can use this data to view video from the onboard camera or to debug and make changes to your code.
+
+Team member submissions will be reviewed automatically, and we will send feedback to the team lead. As a team lead, when your team is satisfied with the results, you will be able to close your submission. See the Project concept for details about the submission process.
 
 ## Submission checklist and requirements
 
@@ -21,11 +27,11 @@ Udacity Self-Driving Car Harware Specs
 
 After your team has confirmed that traffic light detection is working in the simulator, you should test it out using ROS bags that were recorded at the test site: Traffic Light Detection Test Video.
 
-# Project submission instructions
+## Project submission instructions
 
 Once your project satisfies the conditions above, please follow these instructions to submit the project. Note that we will require a submission from each student in order to graduate. To prevent identical team member code from being run on Carla, there are different submission instructions for Team Leads and Team Members. We will run code and provide feedback for Team Lead submissions.
 
-## Team Member or Individual submission instructions (non Team Lead submissions)
+### Team Member or Individual submission instructions (non Team Lead submissions)
 
 The submission should include:
 
@@ -33,7 +39,7 @@ The submission should include:
 * A README file in .txt, .md, or .pdf format. This README should contain the names and Udacity account emails of your team members.  
 **Important: Please leave the Notes to reviewer blank when uploading your submission.**
 
-## Team Lead submission instructions
+### Team Lead submission instructions
 
 Submissions or resubmissions intended for review should include:
 
