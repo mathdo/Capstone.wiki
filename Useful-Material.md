@@ -5,7 +5,16 @@ https://discussions.udacity.com/t/tip-rate-limiting-to-fix-high-vm-cpu-control-l
 https://discussions.udacity.com/t/car-freezes-in-simulator-solved/363942  
 https://discussions.udacity.com/t/using-pycharm-with-ros/405990  
 Please also be aware of the following (from Udactiy's project description):  
-The project that is evaluated on the vehicle should not have any external libraries that aren't included in the starter repo.
+**The project that is evaluated on the vehicle should not have any external libraries that aren't included in the starter repo.**
+
+## ROS
+ROS Wiki: https://wiki.ros.org/   
+ROS Answers: https://answers.ros.org/  
+Cleaning logfiles directory:  
+`rosclean <command>`  
+`Commands:`  
+`rosclean check   (Check usage of log files)`  
+`rosclean purge   (Remove log files)`
 
 ## Control
 https://discussions.udacity.com/t/car-not-moving-forward-solved/401020  
