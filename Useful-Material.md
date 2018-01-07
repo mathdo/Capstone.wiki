@@ -23,11 +23,18 @@ https://discussions.udacity.com/t/solved-compute-cte-without-car-position/364383
 
 ## Perception
 https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traffic-light-detection-and-classification-in-2017-7d9ae8df1c58  
+https://becominghuman.ai/traffic-light-detection-tensorflow-api-c75fdbadac62  
+https://github.com/tensorflow/models/tree/master/research/object_detection Tensorflow Object Detection API  
+https://github.com/diyjac/SDC-System-Integration/tree/master/classifier  
+
+### (Traffic Light) Datasets
+https://discussions.udacity.com/t/survey-traffic-lights/342249  
+https://discussions.udacity.com/t/labeling-images-for-classification/414072  
+http://cocodataset.org/#home COCO Dataset  
 https://hci.iwr.uni-heidelberg.de/node/6132 Bosch Small Traffic Lights Dataset  
 https://github.com/jorcus/CarND-Capstone-Dataset  
-https://discussions.udacity.com/t/survey-traffic-lights/342249  
-https://becominghuman.ai/traffic-light-detection-tensorflow-api-c75fdbadac62  
-https://drive.google.com/file/d/0B-Eiyn-CUQtxdUZWMkFfQzdObUE/view (dataset used in the article above)
+https://drive.google.com/file/d/0B-Eiyn-CUQtxdUZWMkFfQzdObUE/view (used in the article from "becominghuman.ai")  
+https://www.oreilly.com/ideas/object-detection-with-tensorflow  (short overview)
 
 ## Prediction
 
