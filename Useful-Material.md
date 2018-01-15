@@ -26,6 +26,7 @@ https://medium.com/@anthony_sarkis/self-driving-cars-implementing-real-time-traf
 https://becominghuman.ai/traffic-light-detection-tensorflow-api-c75fdbadac62  
 https://github.com/tensorflow/models/tree/master/research/object_detection Tensorflow Object Detection API  
 https://github.com/diyjac/SDC-System-Integration/tree/master/classifier  
+https://github.com/swirlingsand/theres_an_ai_for_that "collection of web based tools for computer vision data preparation and deep learning based object detection built on top of tensorflow object detection"  
 
 ### (Traffic Light) Datasets
 https://discussions.udacity.com/t/survey-traffic-lights/342249  
